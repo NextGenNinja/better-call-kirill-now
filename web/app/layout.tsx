@@ -8,7 +8,7 @@ import { apiGet } from '@/lib/api';
 const inter = Inter({ subsets: ['cyrillic', 'latin'], variable: '--font-inter' });
 const playfair = Playfair_Display({ subsets: ['cyrillic', 'latin'], variable: '--font-playfair' });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://better-call-kirill-now.ru';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
